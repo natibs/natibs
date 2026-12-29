@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/natibs/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-natibs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.google.com/maps/search/?api=1&query=Zurich%2C+Switzerland"><img alt="Based in Zurich" src="https://img.shields.io/badge/Based_in-Zurich_CH-a78bfa?style=for-the-badge"></a>
+  <picture><img alt="Based in Zurich" src="https://img.shields.io/badge/Based_in-Zurich_CH-a78bfa?style=for-the-badge"></picture>
   <a href="mailto:nati.bs%2Bgithub@gmail.com"><img alt="Open to work" src="https://img.shields.io/badge/Status-Open_to_work-22c55e?style=for-the-badge"></a>
 </p>
 
