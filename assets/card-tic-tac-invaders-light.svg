@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="tic-tac-invaders: Tic-tac-toe meets 80s space invaders: green CRT scanlines, a deterministic AI and an arcade-style high-score table." fill="none">
+<title>tic-tac-invaders: Tic-tac-toe meets 80s space invaders: green CRT scanlines, a deterministic AI and an arcade-style high-score table.</title>
+<style><![CDATA[
+
+.title{font:700 31px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#0f172a;letter-spacing:-.5px}
+.desc{font:400 20.5px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#4b5875}
+.chip{font:600 15.5px ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace;fill:#16a34a}
+.lang{font:500 16px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#8a95ad}
+.arrow{animation:nudge 3s ease-in-out infinite}
+.scan{animation:scan 4s linear infinite}
+.glyph{transform-origin:72px 76px;animation:bob 5s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(340px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+]]></style>
+
+<defs>
+  <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a34a" stop-opacity=".9"/><stop offset=".45" stop-color="#dde3f0"/><stop offset="1" stop-color="#dde3f0"/></linearGradient>
+  <radialGradient id="cg" cx="0" cy="0" r="1" gradientTransform="translate(70 60) scale(380 260)"><stop offset="0" stop-color="#16a34a" stop-opacity=".16"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></radialGradient>
+  <clipPath id="cc"><rect width="640" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#cc)">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <rect width="640" height="320" fill="url(#cg)"/>
+  <pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#16a34a" fill-opacity=".05"/></pattern><rect width="640" height="320" fill="url(#sl)"/><rect class="scan" width="640" height="40" fill="#16a34a" fill-opacity=".06"/>
+</g>
+<rect x="1" y="1" width="638" height="318" rx="21" stroke="url(#cb)" stroke-width="2"/>
+<g transform="translate(36 34)"><rect width="72" height="72" rx="18" fill="#16a34a" fill-opacity=".1"/><g class="glyph"><rect x="18" y="12" width="6" height="6" fill="#16a34a"/><rect x="48" y="12" width="6" height="6" fill="#16a34a"/><rect x="24" y="18" width="6" height="6" fill="#16a34a"/><rect x="42" y="18" width="6" height="6" fill="#16a34a"/><rect x="18" y="24" width="6" height="6" fill="#16a34a"/><rect x="24" y="24" width="6" height="6" fill="#16a34a"/><rect x="30" y="24" width="6" height="6" fill="#16a34a"/><rect x="36" y="24" width="6" height="6" fill="#16a34a"/><rect x="42" y="24" width="6" height="6" fill="#16a34a"/><rect x="48" y="24" width="6" height="6" fill="#16a34a"/><rect x="12" y="30" width="6" height="6" fill="#16a34a"/><rect x="18" y="30" width="6" height="6" fill="#16a34a"/><rect x="30" y="30" width="6" height="6" fill="#16a34a"/><rect x="36" y="30" width="6" height="6" fill="#16a34a"/><rect x="48" y="30" width="6" height="6" fill="#16a34a"/><rect x="54" y="30" width="6" height="6" fill="#16a34a"/><rect x="6" y="36" width="6" height="6" fill="#16a34a"/><rect x="12" y="36" width="6" height="6" fill="#16a34a"/><rect x="18" y="36" width="6" height="6" fill="#16a34a"/><rect x="24" y="36" width="6" height="6" fill="#16a34a"/><rect x="30" y="36" width="6" height="6" fill="#16a34a"/><rect x="36" y="36" width="6" height="6" fill="#16a34a"/><rect x="42" y="36" width="6" height="6" fill="#16a34a"/><rect x="48" y="36" width="6" height="6" fill="#16a34a"/><rect x="54" y="36" width="6" height="6" fill="#16a34a"/><rect x="60" y="36" width="6" height="6" fill="#16a34a"/><rect x="6" y="42" width="6" height="6" fill="#16a34a"/><rect x="18" y="42" width="6" height="6" fill="#16a34a"/><rect x="24" y="42" width="6" height="6" fill="#16a34a"/><rect x="30" y="42" width="6" height="6" fill="#16a34a"/><rect x="36" y="42" width="6" height="6" fill="#16a34a"/><rect x="42" y="42" width="6" height="6" fill="#16a34a"/><rect x="48" y="42" width="6" height="6" fill="#16a34a"/><rect x="60" y="42" width="6" height="6" fill="#16a34a"/><rect x="6" y="48" width="6" height="6" fill="#16a34a"/><rect x="18" y="48" width="6" height="6" fill="#16a34a"/><rect x="48" y="48" width="6" height="6" fill="#16a34a"/><rect x="60" y="48" width="6" height="6" fill="#16a34a"/><rect x="24" y="54" width="6" height="6" fill="#16a34a"/><rect x="30" y="54" width="6" height="6" fill="#16a34a"/><rect x="42" y="54" width="6" height="6" fill="#16a34a"/><rect x="48" y="54" width="6" height="6" fill="#16a34a"/></g></g>
+<text class="title" x="130" y="72">tic-tac-invaders</text>
+<g class="arrow"><path d="M588 46h16v16M604 46l-20 20" stroke="#8a95ad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+<text class="desc" x="36" y="162">Tic-tac-toe meets 80s space invaders:</text><text class="desc" x="36" y="191">green CRT scanlines, a deterministic AI</text><text class="desc" x="36" y="220">and an arcade-style high-score table.</text>
+<rect x="36" y="250" width="95" height="34" rx="17" fill="#16a34a" fill-opacity=".12" stroke="#16a34a" stroke-opacity=".35"/><text class="chip" x="83.5" y="272" text-anchor="middle">Angular</text><rect x="141" y="250" width="95" height="34" rx="17" fill="#16a34a" fill-opacity=".12" stroke="#16a34a" stroke-opacity=".35"/><text class="chip" x="188.5" y="272" text-anchor="middle">Signals</text><rect x="246" y="250" width="104" height="34" rx="17" fill="#16a34a" fill-opacity=".12" stroke="#16a34a" stroke-opacity=".35"/><text class="chip" x="298.0" y="272" text-anchor="middle">Retro UI</text>
+<circle cx="137" cy="98" r="6" fill="#3178c6"/>
+<text class="lang" x="151" y="104">TypeScript</text>
+
+</svg>

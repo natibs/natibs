@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="150" viewBox="0 0 1600 150" role="img" aria-label="Thanks for stopping by" fill="none">
+<title>Thanks for stopping by</title>
+<style><![CDATA[
+
+.w1{animation:wave 12s ease-in-out infinite alternate}
+.w2{animation:wave 16s ease-in-out infinite alternate-reverse}
+.bye{font:600 22px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#93a1bd}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+]]></style>
+
+<defs><linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient></defs>
+<path class="w2" d="M0 80 Q50 54 100 80 T200 80 Q250 54 300 80 T400 80 Q450 54 500 80 T600 80 Q650 54 700 80 T800 80 Q850 54 900 80 T1000 80 Q1050 54 1100 80 T1200 80 Q1250 54 1300 80 T1400 80 Q1450 54 1500 80 T1600 80 Q1650 54 1700 80 T1800 80 Q1850 54 1900 80 T2000 80 V150 H0Z" fill="url(#acc)" opacity=".18"/>
+<path class="w1" d="M0 96 Q50 78 100 96 T200 96 Q250 78 300 96 T400 96 Q450 78 500 96 T600 96 Q650 78 700 96 T800 96 Q850 78 900 96 T1000 96 Q1050 78 1100 96 T1200 96 Q1250 78 1300 96 T1400 96 Q1450 78 1500 96 T1600 96 Q1650 78 1700 96 T1800 96 Q1850 78 1900 96 T2000 96 V150 H0Z" fill="url(#acc)" opacity=".35"/>
+<text class="bye" x="800" y="40" text-anchor="middle">Thanks for stopping by.</text>
+
+</svg>

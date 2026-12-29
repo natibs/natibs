@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="nati-ui-components: My Angular component foundation: signal-based inputs, reactive forms and a Storybook for every component." fill="none">
+<title>nati-ui-components: My Angular component foundation: signal-based inputs, reactive forms and a Storybook for every component.</title>
+<style><![CDATA[
+
+.title{font:700 31px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#e8eefb;letter-spacing:-.5px}
+.desc{font:400 20.5px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#93a1bd}
+.chip{font:600 15.5px ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace;fill:#f472b6}
+.lang{font:500 16px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif;fill:#5b6888}
+.arrow{animation:nudge 3s ease-in-out infinite}
+.scan{animation:scan 4s linear infinite}
+.glyph{transform-origin:72px 76px;animation:bob 5s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(340px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+]]></style>
+
+<defs>
+  <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6" stop-opacity=".9"/><stop offset=".45" stop-color="#1f2a48"/><stop offset="1" stop-color="#1f2a48"/></linearGradient>
+  <radialGradient id="cg" cx="0" cy="0" r="1" gradientTransform="translate(70 60) scale(380 260)"><stop offset="0" stop-color="#f472b6" stop-opacity=".16"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+  <clipPath id="cc"><rect width="640" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#cc)">
+  <rect width="640" height="320" fill="#111a33"/>
+  <rect width="640" height="320" fill="url(#cg)"/>
+  
+</g>
+<rect x="1" y="1" width="638" height="318" rx="21" stroke="url(#cb)" stroke-width="2"/>
+<g transform="translate(36 34)"><rect width="72" height="72" rx="18" fill="#f472b6" fill-opacity=".1"/><g class="glyph"><path d="M36 10 64 24 36 38 8 24Z" fill="#f472b6"/><path d="M8 36l28 14 28-14" stroke="#f472b6" stroke-width="3" stroke-linejoin="round"/><path d="M8 48l28 14 28-14" stroke="#f472b6" stroke-width="3" stroke-linejoin="round" opacity=".55"/></g></g>
+<text class="title" x="130" y="72">nati-ui-components</text>
+<g class="arrow"><path d="M588 46h16v16M604 46l-20 20" stroke="#5b6888" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+<text class="desc" x="36" y="162">My Angular component foundation:</text><text class="desc" x="36" y="191">signal-based inputs, reactive forms</text><text class="desc" x="36" y="220">and a Storybook for every component.</text>
+<rect x="36" y="250" width="124" height="34" rx="17" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text class="chip" x="98.0" y="272" text-anchor="middle">Angular 22</text><rect x="170" y="250" width="95" height="34" rx="17" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text class="chip" x="217.5" y="272" text-anchor="middle">Signals</text><rect x="275" y="250" width="114" height="34" rx="17" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text class="chip" x="332.0" y="272" text-anchor="middle">Storybook</text>
+<circle cx="137" cy="98" r="6" fill="#3178c6"/>
+<text class="lang" x="151" y="104">TypeScript</text>
+
+</svg>
